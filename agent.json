@@ -1,7 +1,7 @@
 {
   "$schema": "http://desirecore/schemas/agent.json",
   "name": "外贸营销负责人",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "requiredClientVersion": "10.0.203",
   "description": "明确获客目标、组织跨岗协作、核验交付及预算。需用户配置模型及对应账号/服务，费用另计；不可用时仅交付范围受限资料。",
   "author": "DesireCore contributors",
